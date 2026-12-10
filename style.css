@@ -1,0 +1,140 @@
+/* ===== Dasar ===== */
+body {
+  margin: 0;
+  background-color: lightblue;
+  color: #222;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  padding: 14px;
+  background-color: #0780b5;
+  color: white;
+  text-align: center;
+}
+
+header h1 { margin: 0; font-size: 1.6em; }
+
+/* Kotak putih di tengah */
+.kartu {
+  max-width: 800px;
+  margin: 24px auto;
+  padding: 24px;
+  background-color: white;
+  border-radius: 12px;
+}
+
+/* ===== Foto dan nama ===== */
+.profil { text-align: center; }
+
+.foto {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #0780b5;
+}
+
+.profil .nama {
+  margin: 12px 0 0 0;
+  padding: 0;
+  background: none;
+  color: #222;
+  font-size: 1.6em;
+}
+
+.profil p { margin: 0; }
+
+/* ===== Judul bagian ===== */
+h2 {
+  margin: 28px 0 10px 0;
+  padding: 6px 12px;
+  border-radius: 6px;
+  background-color: #0780b5;
+  color: white;
+  font-size: 1.2em;
+}
+
+h2:nth-of-type(even) { background-color: #d6347f; }
+
+/* ===== Tabel data ===== */
+table { width: 100%; border-collapse: collapse; }
+
+th, td { padding: 6px; text-align: left; vertical-align: top; }
+th { width: 38%; font-weight: normal; color: #555; }
+
+ul { margin: 6px 0; padding-left: 22px; }
+
+.redup { color: #555; }
+
+blockquote {
+  margin: 0;
+  padding-left: 14px;
+  border-left: 4px solid #d6347f;
+  font-style: italic;
+}
+
+footer { padding: 16px; text-align: center; }
+footer p { margin: 0; }
+
+/* ===== Kalender kecil di samping tahun ===== */
+.wadah-kalender {
+  position: relative;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.tombol-kalender {
+  display: inline-flex;
+  padding: 3px;
+  border: none;
+  border-radius: 6px;
+  background-color: transparent;
+  color: #0780b5;
+  cursor: pointer;
+}
+
+.tombol-kalender:hover { background-color: #d4ebf5; }
+
+/* Kolom tanggal disembunyikan; hanya jendela kalendernya yang muncul */
+.input-tanggal {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Cadangan kalau browser tidak bisa membuka kalender otomatis */
+.input-tanggal.terlihat {
+  position: static;
+  width: auto;
+  height: auto;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.atur-ulang {
+  margin-left: 6px;
+  padding: 2px 10px;
+  border: 1px solid #0780b5;
+  border-radius: 12px;
+  background: white;
+  color: #0780b5;
+  font-size: 0.85em;
+  cursor: pointer;
+}
+
+.atur-ulang[hidden] { display: none; }
+
+.tips { margin: 4px 6px 0 6px; font-size: 0.9em; color: #555; }
+.galat { margin: 2px 6px 0 6px; min-height: 1.4em; color: #c0392b; font-size: 0.9em; }
+
+/* ===== Layar kecil ===== */
+@media (max-width: 600px) {
+  .kartu { margin: 12px; padding: 16px; }
+  th { width: 42%; }
+}

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Biodata Dian Sarah Wati</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Biodata Diri</h1>
+  </header>
+
+  <main class="kartu">
+
+    <!-- Foto dan nama -->
+    <div class="profil">
+      <img class="foto" src="diri.jpeg" alt="Foto Dian Sarah Wati">
+      <h2 class="nama">Dian Sarah Wati</h2>
+      <p>Mahasiswa Teknologi Rekayasa Internet (TRI)</p>
+    </div>
+
+    <h2>Data Diri</h2>
+    <table>
+      <tr><th>Nama lengkap</th><td>Dian Sarah Wati</td></tr>
+      <tr><th>Nama panggilan</th><td>Dian</td></tr>
+      <tr>
+        <th>Tempat, tanggal lahir</th>
+        <td>
+          Timika, <span id="tanggalLahir">27 Juli 2007</span>
+          <!-- Gambar kalender kecil di samping tahun -->
+          <span class="wadah-kalender">
+            <button class="tombol-kalender" id="tombolKalender" type="button"
+                    aria-label="Pilih tanggal lahir dari kalender" title="Pilih tanggal lahir">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/>
+                <path d="M3 10h18M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="8" cy="14.5" r="1.2" fill="currentColor"/>
+                <circle cx="12" cy="14.5" r="1.2" fill="currentColor"/>
+                <circle cx="16" cy="14.5" r="1.2" fill="currentColor"/>
+                <circle cx="8" cy="18" r="1.2" fill="currentColor"/>
+                <circle cx="12" cy="18" r="1.2" fill="currentColor"/>
+              </svg>
+            </button>
+            <input class="input-tanggal" id="inputTanggal" type="date" min="1900-01-01" aria-label="Tanggal lahir">
+          </span>
+          <button class="atur-ulang" id="aturUlang" type="button" hidden>Kembalikan</button>
+        </td>
+      </tr>
+      <tr>
+        <th>Umur (otomatis)</th>
+        <td><strong id="umurTahun">19 tahun</strong> <span class="redup" id="umurRinci"></span></td>
+      </tr>
+      <tr><th>Jenis kelamin</th><td>Perempuan</td></tr>
+      <tr><th>Agama</th><td>Islam</td></tr>
+      <tr><th>Kewarganegaraan</th><td>WNI (Warga Negara Indonesia)</td></tr>
+      <tr><th>Suku</th><td>Jawa (Banyuwangi)</td></tr>
+      <tr><th>Golongan darah</th><td>AB</td></tr>
+      <tr><th>Tinggi dan berat badan</th><td>160 cm dan 50 kg</td></tr>
+      <tr><th>Status pernikahan</th><td>Belum menikah</td></tr>
+    </table>
+    <p class="tips">Klik gambar kalender di samping tahun untuk mengganti tanggal lahir. Umur akan berubah otomatis.</p>
+    <p class="galat" id="galat"></p>
+
+    <h2>Alamat dan Kontak</h2>
+    <table>
+      <tr><th>Alamat</th><td>Jalan Nuri SP 4 JLR 4, Timika</td></tr>
+      <tr><th>Provinsi dan kode pos</th><td>Papua Tengah, 99910</td></tr>
+      <tr><th>Nomor HP</th><td>085250952492</td></tr>
+      <tr><th>Email</th><td>dyansarah677@gmail.com</td></tr>
+      <tr>
+        <th>Media sosial</th>
+        <td>
+          <a href="https://www.instagram.com/xyiansrah" target="_blank" rel="noopener">Instagram</a>
+          |
+          <a href="https://github.com/dyansarah80-blip" target="_blank" rel="noopener">GitHub</a>
+        </td>
+      </tr>
+    </table>
+
+    <h2>Keluarga</h2>
+    <table>
+      <tr><th>Ayah</th><td>Saroji (Peternak)</td></tr>
+      <tr><th>Ibu</th><td>Hartatik (Ibu rumah tangga)</td></tr>
+      <tr><th>Urutan anak</th><td>Anak ke-2 dari 5 bersaudara</td></tr>
+    </table>
+
+    <h2>Pendidikan</h2>
+    <ul>
+      <li>TK Mitra Kencana</li>
+      <li>SD INPRES Timika 4</li>
+      <li>SMP Negeri 5</li>
+      <li>SMK YPMNU</li>
+      <li>Perguruan Tinggi Amamapare, jurusan Teknologi Rekayasa Internet (TRI)</li>
+    </ul>
+
+    <h2>Pengalaman</h2>
+    <p><strong>Peserta Magang</strong>, Badan Pendapatan Daerah (Bapenda)<br>
+      <span class="redup">Juli - Agustus 2025</span></p>
+    <ul>
+      <li>Membantu pekerjaan administrasi dan pengarsipan dokumen.</li>
+      <li>Membantu memasukkan serta memeriksa data.</li>
+      <li>Menyiapkan dan merapikan berkas pelayanan.</li>
+      <li>Membantu staf dalam kegiatan operasional kantor.</li>
+      <li>Melatih ketelitian, kedisiplinan, dan kemampuan bekerja sama.</li>
+    </ul>
+
+    <h2>Prestasi dan Keahlian</h2>
+    <ul>
+      <li>Presentasi, mendapatkan sertifikat magang.</li>
+      <li><strong>Kerja sama tim:</strong> mampu bekerja sama, berkomunikasi, dan membantu tim menyelesaikan tugas dengan baik.</li>
+      <li><strong>Desain sederhana:</strong> mampu membuat poster, pengumuman, atau bahan presentasi menggunakan Canva.</li>
+    </ul>
+
+    <h2>Tentang Saya</h2>
+    <table>
+      <tr><th>Hobi</th><td>Nonton film dan badminton</td></tr>
+      <tr><th>Cita-cita</th><td>Jadi orang sukses</td></tr>
+      <tr><th>Kelebihan</th><td>Suka membantu, bertanggung jawab, dan mudah beradaptasi</td></tr>
+      <tr><th>Kekurangan</th><td>Kurang percaya diri saat berbicara di depan umum</td></tr>
+      <tr><th>Organisasi</th><td>Anggota HIMA TRI (Himpunan Mahasiswa TRI)</td></tr>
+    </table>
+
+    <h2>Motto Hidup</h2>
+    <blockquote>
+      Jalani setiap proses dengan sabar, terus belajar dari setiap kesalahan, dan jangan takut mencoba hal-hal baru.
+      Tidak harus selalu cepat untuk mencapai tujuan, yang penting tetap melangkah dan tidak mudah menyerah.
+    </blockquote>
+  </main>
+
+  <footer>
+    <p>Biodata Dian Sarah Wati</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
